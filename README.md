@@ -11,8 +11,6 @@ A personal portfolio website built with HTML, CSS, and JavaScript. It is designe
 
 ## Portfolio Preview
 
-![Hero Section](assets/hero.png)
-
 ![Project 1](assets/project1.png)
 
 ![Project 2](assets/project2.png)
